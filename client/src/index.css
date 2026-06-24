@@ -46,10 +46,9 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* Animated gradient underline for the navbar */
-.nav-gradient-border {
-  position: relative;
-}
+/* Animated gradient underline for the navbar.
+   No position rule here: the nav already uses Tailwind's `fixed`, which is the
+   containing block for this absolutely positioned pseudo-element. */
 .nav-gradient-border::after {
   content: '';
   position: absolute;
